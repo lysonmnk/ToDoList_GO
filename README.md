@@ -1,4 +1,4 @@
-by : Lyson P.E. Mank
+
 <h1 align="center"> ToDoList_GO</h1>
 <p align="center">
   <b>A simple and powerful CLI-based To-Do List application written in Go</b><br>
