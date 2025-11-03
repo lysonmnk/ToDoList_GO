@@ -7,7 +7,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-Go-blue.svg?style=flat-square" alt="Language: Go">
-  <img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="License: MIT">
   <img src="https://img.shields.io/github/last-commit/lysonmnk/ToDoList_GO?style=flat-square" alt="Last Commit">
 </p>
 
